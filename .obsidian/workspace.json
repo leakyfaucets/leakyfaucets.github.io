@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7e3cd8b8c7a8cda7",
+        "id": "40814db6872a4dd4",
         "type": "tabs",
         "children": [
           {
-            "id": "9b21f7b66606d8e9",
+            "id": "4d7ef2002f9fc528",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -200,21 +200,28 @@
       "bases:新建数据库": false
     }
   },
-  "active": "25988040d62007e4",
+  "active": "4d7ef2002f9fc528",
   "lastOpenFiles": [
+    "_posts/2026-06-11-linguistics.md",
+    "_posts/2026-06-11-github-pages.md",
+    "scripts/2026-06-05-effect-size.md",
+    "scripts/2026-11-04-harmony.md",
+    "_posts/2026-06-11-mamba.md",
+    "_posts/2026-06-19-html.md",
+    "_posts/2026-07-26-music-theory.md",
+    "_posts/2026-09-16-linear-algebra.md",
+    "_posts/2026-09-24-musescore.md",
+    "_posts/2026-11-08-backpropagation.md",
+    "about.md",
     "assets/files/ptb.test.txt",
     "assets/files/ptb.train.txt",
     "assets/files/ptb.valid.txt",
-    "scripts/2026-11-04-harmony.md",
-    "_posts/2026-09-16-linear-algebra.md",
     "scripts/2026-10-28-deep-learning.ipynb",
     "scripts/2026-10-28-deep-learning.md",
     "scripts/Word2Vec.md",
     "scripts/2026-09-15-linguistics.md",
-    "about.md",
     "README.md",
     "index.md",
-    "scripts/2026-06-05-effect-size.md",
     "scripts/2026-06-11-linguistics-xmind.md",
     "scripts/2026-09-15-acoustics.md",
     "scripts/2026-09-24-musescore.md",
